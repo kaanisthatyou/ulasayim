@@ -1,0 +1,26 @@
+{
+  "nav": {
+    "home": "Ana Sayfa",
+    "routes": "Rotalarım",
+    "account": "Hesabım",
+    "about": "Hakkımızda",
+    "login": "Giriş Yap",
+    "logout": "Çıkış Yap"
+  },
+  "home": {
+    "title": "Nereye gitmek istersiniz?",
+    "subtitle": "Kendi kelimelerinizle anlatın, en iyi rotayı bulalım.",
+    "search_placeholder": "Örn: Kadıköy'den binip Beşiktaş'a geçmek istiyorum...",
+    "search_button": "Rota Bul"
+  },
+  "route": {
+    "origin": "Başlangıç",
+    "destination": "Hedef",
+    "find_route": "Rota Bul",
+    "confidence_warning": "Yapay zeka konumunuzu tam anlayamamış olabilir. Lütfen haritadan kontrol edin."
+  },
+  "errors": {
+    "not_found": "Bulunamadı",
+    "network_error": "Bağlantı hatası"
+  }
+}

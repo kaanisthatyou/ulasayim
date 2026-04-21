@@ -1,0 +1,26 @@
+{
+  "nav": {
+    "home": "Home",
+    "routes": "I Miei Percorsi",
+    "account": "Account",
+    "about": "Chi siamo",
+    "login": "Accedi",
+    "logout": "Esci"
+  },
+  "home": {
+    "title": "Dove vuoi andare?",
+    "subtitle": "Descrivilo a parole tue, troveremo il percorso migliore.",
+    "search_placeholder": "Es: Voglio andare da Kadıköy a Beşiktaş...",
+    "search_button": "Trova percorso"
+  },
+  "route": {
+    "origin": "Origine",
+    "destination": "Destinazione",
+    "find_route": "Trova percorso",
+    "confidence_warning": "L'IA potrebbe non aver compreso perfettamente la tua posizione. Controlla sulla mappa."
+  },
+  "errors": {
+    "not_found": "Non trovato",
+    "network_error": "Errore di rete"
+  }
+}

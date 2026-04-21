@@ -1,0 +1,26 @@
+{
+  "nav": {
+    "home": "Home",
+    "routes": "My Routes",
+    "account": "Account",
+    "about": "About",
+    "login": "Login",
+    "logout": "Logout"
+  },
+  "home": {
+    "title": "Where do you want to go?",
+    "subtitle": "Describe it in your own words, we'll find the best route.",
+    "search_placeholder": "E.g.: I want to go from Kadıköy to Beşiktaş...",
+    "search_button": "Find Route"
+  },
+  "route": {
+    "origin": "Origin",
+    "destination": "Destination",
+    "find_route": "Find Route",
+    "confidence_warning": "AI might not have perfectly understood your location. Please verify on the map."
+  },
+  "errors": {
+    "not_found": "Not found",
+    "network_error": "Network error"
+  }
+}

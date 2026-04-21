@@ -1,0 +1,26 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "routes": "Mes itinéraires",
+    "account": "Compte",
+    "about": "À propos",
+    "login": "Connexion",
+    "logout": "Déconnexion"
+  },
+  "home": {
+    "title": "Où voulez-vous aller ?",
+    "subtitle": "Décrivez-le avec vos propres mots, nous trouverons le meilleur itinéraire.",
+    "search_placeholder": "Ex : Je veux aller de Kadıköy à Beşiktaş...",
+    "search_button": "Trouver l'itinéraire"
+  },
+  "route": {
+    "origin": "Départ",
+    "destination": "Arrivée",
+    "find_route": "Trouver l'itinéraire",
+    "confidence_warning": "L'IA n'a peut-être pas parfaitement compris votre position. Veuillez vérifier sur la carte."
+  },
+  "errors": {
+    "not_found": "Non trouvé",
+    "network_error": "Erreur réseau"
+  }
+}
