@@ -1,0 +1,26 @@
+{
+  "nav": {
+    "home": "Startseite",
+    "routes": "Meine Routen",
+    "account": "Konto",
+    "about": "Über uns",
+    "login": "Anmelden",
+    "logout": "Abmelden"
+  },
+  "home": {
+    "title": "Wohin möchten Sie fahren?",
+    "subtitle": "Beschreiben Sie es in Ihren eigenen Worten, wir finden die beste Route.",
+    "search_placeholder": "Z.B.: Ich möchte von Kadıköy nach Beşiktaş fahren...",
+    "search_button": "Route finden"
+  },
+  "route": {
+    "origin": "Start",
+    "destination": "Ziel",
+    "find_route": "Route finden",
+    "confidence_warning": "Die KI hat Ihren Standort möglicherweise nicht perfekt verstanden. Bitte überprüfen Sie die Karte."
+  },
+  "errors": {
+    "not_found": "Nicht gefunden",
+    "network_error": "Netzwerkfehler"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "routes": "Mis Rutas",
+    "account": "Cuenta",
+    "about": "Acerca de",
+    "login": "Iniciar sesión",
+    "logout": "Cerrar sesión"
+  },
+  "home": {
+    "title": "¿A dónde quieres ir?",
+    "subtitle": "Descríbelo con tus propias palabras, encontraremos la mejor ruta.",
+    "search_placeholder": "Ej: Quiero ir de Kadıköy a Beşiktaş...",
+    "search_button": "Buscar ruta"
+  },
+  "route": {
+    "origin": "Origen",
+    "destination": "Destino",
+    "find_route": "Buscar ruta",
+    "confidence_warning": "Es posible que la IA no haya entendido perfectamente tu ubicación. Por favor, compruébalo en el mapa."
+  },
+  "errors": {
+    "not_found": "No encontrado",
+    "network_error": "Error de red"
+  }
+}
